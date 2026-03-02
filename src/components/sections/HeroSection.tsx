@@ -36,9 +36,7 @@ export default function HeroSection() {
       ref={rootRef}
       className="relative min-h-screen w-full overflow-hidden"
     >
-      <div className="absolute inset-0 -z-10">
-        <Scene />
-      </div>
+      <div className="absolute inset-0 -z-10">{/* <Scene /> */}</div>
 
       <div className="mx-auto flex min-h-screen max-w-5xl flex-col justify-center px-6 pt-24 pb-16">
         <p data-hero className="text-sm text-foreground/70">
